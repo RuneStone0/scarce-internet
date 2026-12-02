@@ -22,6 +22,45 @@
           "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.2.0"
         }
       ]
+    },
+    {
+      "month": "2026-12",
+      "added_at": "2026-12-02T13:04:07+00:00",
+      "note": "x402 organic volume hit $1.7M/30d (+161%) but earning sellers fell to 88 and the top 10 took 88%; an independent probe saw 6,809 weekly payers at ~3c each. L402 stayed vendor-led (Aperture v0.6.0, pi402); independent listings are small (Bitrovas, 100 sats/call, newsletter-sourced). x402's spec lists Lightning (lnbtc) since September, so BTC settles inside the stablecoin standard. Cloudflare shipped controls, not pricing.",
+      "sources": [
+        {
+          "title": "State of x402 - December 2026",
+          "url": "https://x402stats.io/reports/2026-12"
+        },
+        {
+          "title": "Blockchain IQ - The x402 market in November 2026",
+          "url": "https://www.blockchainiq.co/blog/new-dispatch-x402-market-november-2026"
+        },
+        {
+          "title": "aperture v0.6.0 release notes",
+          "url": "https://github.com/lightninglabs/aperture/releases/tag/v0.6.0"
+        },
+        {
+          "title": "Announcing pi402 (Lightning Labs, vendor)",
+          "url": "https://lightning.engineering/posts/2026-11-12-pi-402/"
+        },
+        {
+          "title": "Bitrovas L402 API docs",
+          "url": "https://api.bitrovas.ch/docs"
+        },
+        {
+          "title": "x402 Payment Schemes (Bitcoin Lightning, lnbtc)",
+          "url": "https://docs.x402.org/schemes/overview"
+        },
+        {
+          "title": "Cloudflare - visibility and control for personal agents",
+          "url": "https://blog.cloudflare.com/personal-agents-visibility-control/"
+        },
+        {
+          "title": "Cloudflare - Introducing Search for Agents",
+          "url": "https://blog.cloudflare.com/search-for-agents/"
+        }
+      ]
     }
   ]
 }
